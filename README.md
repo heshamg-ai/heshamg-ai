@@ -27,11 +27,13 @@ Before this I was a database developer at Infineon for two and a half years. I b
   <img src="assets/race.svg" width="100%" alt="A pixel-art race on 102 real tasks. Round 1, does the code work: the best AI agent reaches 94%. Round 2, is it really faster: the same agent stops at 18%, and human experts reach 93%.">
 </picture></p>
 
-That was the question of my master's thesis at TU Munich. I tested 5 LLMs on real speed fixes from pandas, scikit-learn and xarray. It contributed to [SWE-Opt](https://arxiv.org/abs/2606.25530), a paper I co-authored that was accepted at NeurIPS 2026.
+That was the question of my master's thesis at TU Munich. I tested 5 LLMs on real speed fixes from pandas, scikit-learn and xarray. It contributed to SWE-Opt, a paper I co-authored that was accepted at NeurIPS 2026.
 
 In the paper, the best agent wrote code that passes the tests on 94% of the 102 tasks. But it was really faster on only 18%. Human experts got 93%.
 
 That's why I test everything before it goes live.
+
+**SWE-Opt:** [Paper](https://arxiv.org/abs/2606.25530) · [NeurIPS 2026 page](https://neurips.cc/virtual/2026/poster/139202) · [Code](https://github.com/SWE-Opt/SWE-Opt)
 
 ### What I build with
 
